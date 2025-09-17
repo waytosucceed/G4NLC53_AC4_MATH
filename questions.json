@@ -1,0 +1,32 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which unit is suitable for a water tank?",
+    "options": ["Litres", "Millilitres"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which unit is suitable for measuring a teacup?",
+    "options": ["Litres", "Millilitres"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "What does capacity mean?",
+    "options": ["Weight of a container", "How much liquid a container holds", "The length of a container", "None of the above"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "0.25 L = ? mL",
+    "options": ["25 mL", "250 mL", "2500 mL", "25000 mL"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "9500 mL = ? L",
+    "options": ["9.5 L", "0.95 L", "95 L", "900 L"],
+    "correct": 0
+  }
+]
